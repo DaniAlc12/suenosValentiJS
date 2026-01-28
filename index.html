@@ -1,24 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sueños Valenti</title>
-</head>
-<body>
-    <h1>Bienvenido a Sueños Valenti – Sesiones Interactivas</h1>
-    <h3>Seleccione una de las siguientes opciones:</h3>
-    <button id="btnSesiones">Ver sesiones</button>
-    <section id="gridSesiones"></section>
-    <br>
-    <button id="btnCarrito">Carrito</button>
-    <section id="carrito">
-        <ul id="listaCarrito" class="list"></ul>
-        <br>
-        <span id="txtUnidades">0 ud</span>
-        <strong id="txtTotal">0.00 €</strong>
-    </section>
-    <button id="btnContacto">Contacto</button>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Bienvenido a Sueños Valenti – Sesiones Interactivas</h1>
+      <p>Seleccione una de las siguientes opciones:</p>
+    </header>
+
+    <main class="container">
+      <section id="catalogo-container">
+        <button id="btnSesiones">Ver sesiones</button>
+        <div id="gridSesiones" class="grid-container"></div>
+      </section>
+
+      <aside id="carrito-container">
+        <h2>Tu Carrito</h2>
+        <div id="carrito-card">
+          <ul id="listaCarrito" class="list"></ul>
+          <div class="carrito-resumen">
+            <p>Unidades: <span id="txtUnidades">0 ud</span></p>
+            <p>Total: <strong id="txtTotal">0.00 €</strong></p>
+          </div>
+          <div id="acciones-carrito"></div>
+        </div>
+      </aside>
+    </main>
+    <footer>
+      <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+    </footer>
     <script type="module" src="js/main.js"></script>
-</body>
+  </body>
 </html>

@@ -33,9 +33,10 @@ export function mostrarSesiones() {
 
 function pintarSesiones(sesion) {
   const listaSesiones = document.createElement("div");
+  listaSesiones.classList.add("card-sesion");
   listaSesiones.innerHTML = `
-        <span class="id-sesion">${sesion.id}</span>
-        <h4>${sesion.nombre}</h4>
+        <img src="${sesion.imagen}" alt="${sesion.nombre}" />
+        <h4>${sesion.id}.${sesion.nombre}</h4>
         <p class="price">$${sesion.precio}</p>
         <button class="btn-add" data-id="${sesion.id}">Añadir al carrito</button>
     `;

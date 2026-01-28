@@ -1,0 +1,120 @@
+:root {
+    --fuente-principal: 'Segoe UI', Roboto, sans-serif;
+
+    --color-fondo: #260049;      
+    --color-tarjeta: #ffffff;    
+    --color-primario: #160438;    
+    --color-texto: #f3f3f3;       
+
+    --radio-esquina: 15px;        
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.container {
+    display: flex;
+}
+
+#catalogo-container {
+    flex: 3;
+}
+
+#carrito-container {
+    flex: 1;
+    position: sticky; top:20px;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+#gridSesiones {
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px; 
+    padding: 10px;
+}
+
+.card-sesion img {
+    width: 100%;      
+    height: 150px;     
+    object-fit: cover; 
+    border-radius: 4px; 
+}
+
+.card-sesion {
+    display: flex; 
+    flex-direction: column; 
+    gap: .5rem;
+    border: 1px solid #3d2b56; 
+    padding: 1rem; 
+    border-radius: 12px;
+    background: #0b0118;
+    min-height: 380px; 
+    transition: all 0.3s ease;
+}
+
+.card-sesion button {
+    margin-top: auto;
+}
+.card-sesion h4{ margin:.2rem 0; font-size:1.05rem; }
+.card-sesion p{ margin:.1rem 0; color:var(--muted); font-size:.95rem; }
+
+.card-sesion:hover{
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transform: translateY(-5px);
+}
+
+.btn-add {
+    border-radius: var(--radio-esquina);
+    height: 35px;
+}
+
+.btn-add:hover {
+    background-color: #3d2b56; 
+    transform: scale(1.05);   
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#carrito-container {
+    margin-right: 20px;
+    flex: 1;
+    position: sticky;
+    top: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radio-esquina);
+    border: 1px solid #3d2b56;
+    padding: 2rem;
+}
+
+#listaCarrito button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 2px 8px;
+    margin: 0 2px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btnVaciar {
+    background-color: #e2afb4;
+    width: 90%;
+    border-radius: var(--radio-esquina);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
